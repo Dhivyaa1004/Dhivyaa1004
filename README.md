@@ -1,4 +1,4 @@
-# Hi, I’m Dhivyaa D M!
+# Hi, I’m Dhivyaa!
 
 I specialize in AI and Machine Learning, with experience in deep learning, computer vision, and data analysis.
 
